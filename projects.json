@@ -1,26 +1,148 @@
 [
     {
+        "title": "Pet Care",
+        "description": "Arquitetura IoT distribuída com consenso bizantino 2f+1, failover automático, Pyro5 RPC, MQTT e dashboard via SSE.",
+        "category": "logic",
+        "tags": [
+            {
+                "name": "IoT",
+                "class": "bg-back"
+            },
+            {
+                "name": "MQTT",
+                "class": "bg-logic"
+            },
+            {
+                "name": "SSE",
+                "class": "bg-ui"
+            }
+        ],
+        "prodUrl": "",
+        "repoUrl": "https://github.com/moimanu/pet-care",
+        "challenge": "Garantir tolerância a falhas e alta disponibilidade em uma rede distribuída de sensores IoT para monitoramento de pets mesmo diante de nós instáveis ou falhas bizantinas.",
+        "solution": "Implementei uma arquitetura distribuída com consenso bizantino (2f+1), failover automático, comunicação via Pyro5 RPC e broker MQTT, além de um dashboard web em tempo real utilizando Server-Sent Events (SSE).",
+        "themes": [
+            "distributed",
+            "engineering"
+        ],
+        "stacks": [
+            "python",
+            "javascript",
+            "html5",
+            "css3",
+            "sqlite"
+        ]
+    },
+    {
+        "title": "Booaard",
+        "description": "Quadro visual interativo e colaborativo em tempo real construído com stack Vanilla e Firebase.",
+        "category": "uiux",
+        "tags": [
+            {
+                "name": "Product",
+                "class": "bg-ui"
+            },
+            {
+                "name": "Real-Time",
+                "class": "bg-back"
+            }
+        ],
+        "prodUrl": "https://booaard.vercel.app/",
+        "repoUrl": "",
+        "challenge": "Entregar um produto funcional e responsivo de quadro interativo com sincronização em nuvem sem depender de frameworks pesados no front-end.",
+        "solution": "Desenvolvi a aplicação com HTML5, CSS3 e Vanilla JavaScript integrados ao Firebase para persistência e atualização em tempo real, mantendo a interface leve e direta.",
+        "themes": [
+            "distributed",
+            "uiux"
+        ],
+        "stacks": [
+            "javascript",
+            "html5",
+            "css3",
+            "firebase",
+            "vercel"
+        ]
+    },
+    {
+        "title": "Water Potability",
+        "description": "Modelo de Machine Learning e aplicação interativa para predição de potabilidade da água.",
+        "category": "logic",
+        "tags": [
+            {
+                "name": "ML",
+                "class": "bg-logic"
+            },
+            {
+                "name": "Data",
+                "class": "bg-back"
+            }
+        ],
+        "prodUrl": "",
+        "repoUrl": "https://github.com/moimanu/water-potability",
+        "challenge": "Analisar parâmetros físico-químicos da água e construir um pipeline de classificação confiável e acessível para prever potabilidade.",
+        "solution": "Treinei um modelo preditivo em Python gerenciado com uv e disponibilizei uma aplicação interativa para testar diferentes amostras e visualizar os resultados.",
+        "themes": [
+            "algorithms",
+            "engineering"
+        ],
+        "stacks": [
+            "python",
+            "sqlite"
+        ]
+    },
+    {
+        "title": "Learning Rust",
+        "description": "Material e exercícios práticos para estudo de Rust e Análise de Algoritmos.",
+        "category": "logic",
+        "tags": [
+            {
+                "name": "Algos",
+                "class": "bg-logic"
+            },
+            {
+                "name": "Memory",
+                "class": "bg-back"
+            }
+        ],
+        "prodUrl": "",
+        "repoUrl": "https://github.com/moimanu/learning-rust",
+        "challenge": "Dominar o modelo de ownership, borrowing e gerenciamento de memória do Rust aplicando-os diretamente na análise de complexidade e algoritmos.",
+        "solution": "Estruturei um repositório com exercícios práticos, benchmarks e implementações algorítmicas comentadas focadas em segurança de memória e performance.",
+        "themes": [
+            "algorithms"
+        ],
+        "stacks": [
+            "rust"
+        ]
+    },
+    {
         "title": "Tech SIPrepare SPA",
         "description": "Plataforma SPA para envio de vídeos de resolução do ENADE.",
         "category": "uiux",
         "tags": [
             {
+                "name": "Sheets",
+                "class": "bg-logic"
+            },
+            {
                 "name": "Fullstack",
                 "class": "bg-ui"
-            },
-            {
-                "name": "Real Project",
-                "class": "bg-ui"
-            },
-            {
-                "name": "Sheets API",
-                "class": "bg-logic"
             }
         ],
         "prodUrl": "https://techsiprepare.github.io/",
         "repoUrl": "https://github.com/techsiprepare/techsiprepare.github.io",
         "challenge": "Disponibilizar uma plataforma intuitiva e de baixo custo de manutenção para alunos de Sistemas de Informação resolverem questões do ENADE e acessarem explicações em vídeo sem dependência de infraestrutura paga de banco de dados.",
-        "solution": "Desenvolvi uma SPA (Single Page Application) em Vanilla JavaScript baseada em arquivos estáticos que consome dados dinâmicos do Google Sheets. A interface oferece filtragem de questões por ano, gabaritos em tempo real e integração com vídeos explicativos do YouTube."
+        "solution": "Desenvolvi uma SPA (Single Page Application) em Vanilla JavaScript baseada em arquivos estáticos que consome dados dinâmicos do Google Sheets. A interface oferece filtragem de questões por ano, gabaritos em tempo real e integração com vídeos explicativos do YouTube.",
+        "themes": [
+            "distributed",
+            "uiux"
+        ],
+        "stacks": [
+            "javascript",
+            "css3",
+            "python",
+            "html5"
+        ]
     },
     {
         "title": "ENADE Searcher & Data Engine",
@@ -28,11 +150,7 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Python",
-                "class": "bg-logic"
-            },
-            {
-                "name": "OCR / Tesseract",
+                "name": "OCR",
                 "class": "bg-back"
             },
             {
@@ -43,21 +161,20 @@
         "prodUrl": "",
         "repoUrl": "https://github.com/techsiprepare/enade-searcher",
         "challenge": "Processar e mapear com precisão questões de provas do ENADE em arquivos PDF heterogêneos, superando problemas de digitalização, falta de texto nativo em certas páginas e inconsistências na numeração de questões objetivas e discursivas.",
-        "solution": "Desenvolvi uma ferramenta em Python com pipeline híbrida unificada. O sistema analisa a sequência textual das páginas, identifica lacunas e aplica OCR via Tesseract e Poppler apenas onde necessário. Em seguida, um mapper inteligente com extração de layout remove rascunhos, trata duplicatas e gera um CSV estruturado mapeando IDs, questões, tipos e páginas."
+        "solution": "Desenvolvi uma ferramenta em Python com pipeline híbrida unificada. O sistema analisa a sequência textual das páginas, identifica lacunas e aplica OCR via Tesseract e Poppler apenas onde necessário. Em seguida, um mapper inteligente com extração de layout remove rascunhos, trata duplicatas e gera um CSV estruturado mapeando IDs, questões, tipos e páginas.",
+        "themes": [
+            "algorithms",
+            "engineering"
+        ],
+        "stacks": [
+            "python"
+        ]
     },
     {
         "title": "Mapa de Carreira Radial BSI",
         "description": "Visualização e mapeamento currícular de Sistemas de Informação.",
         "category": "uiux",
         "tags": [
-            {
-                "name": "D3.js",
-                "class": "bg-ui"
-            },
-            {
-                "name": "Vanilla JS",
-                "class": "bg-ui"
-            },
             {
                 "name": "Data Viz",
                 "class": "bg-logic"
@@ -66,7 +183,19 @@
         "prodUrl": "https://radial-career-map.vercel.app/",
         "repoUrl": "https://github.com/moimanu/system-information-radial-career-map",
         "challenge": "Representar a grade curricular do curso de BSI em um mapa conceitual sem poluir a interface visual nem dificultar a navegação de dependências entre disciplinas.",
-        "solution": "Construção de uma aplicação web interativa em D3.js e SVG modularizado em arquitetura baseada em eventos (EventBus, Store e Design Patterns como Strategy). O sistema renderiza o PPC do curso em anéis radiais interativos, visualização focal em árvore de dependências e filtros dinâmicos por eixos de formação e natureza das disciplinas."
+        "solution": "Construção de uma aplicação web interativa em D3.js e SVG modularizado em arquitetura baseada em eventos (EventBus, Store e Design Patterns como Strategy). O sistema renderiza o PPC do curso em anéis radiais interativos, visualização focal em árvore de dependências e filtros dinâmicos por eixos de formação e natureza das disciplinas.",
+        "themes": [
+            "algorithms",
+            "uiux"
+        ],
+        "stacks": [
+            "javascript",
+            "python",
+            "html5",
+            "css3",
+            "d3js",
+            "vercel"
+        ]
     },
     {
         "title": "Response Lifecycle Management",
@@ -74,12 +203,12 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Architecture",
-                "class": "bg-logic"
-            },
-            {
                 "name": "Apps Script",
                 "class": "bg-back"
+            },
+            {
+                "name": "Arch",
+                "class": "bg-logic"
             },
             {
                 "name": "Backend",
@@ -89,7 +218,16 @@
         "prodUrl": "",
         "repoUrl": "https://github.com/techsiprepare/response-lifecycle-management",
         "challenge": "Gerenciar o fluxo de submissão de respostas dos estudantes sem comprometer a performance e a consistência dos dados.",
-        "solution": "Implementei um pipeline de backend serverless via Google Apps Script que trata o ciclo de vida do envio de respostas, registra histórico de tentativas e gera métricas para o sistema de avaliação continuada do projeto."
+        "solution": "Implementei um pipeline de backend serverless via Google Apps Script que trata o ciclo de vida do envio de respostas, registra histórico de tentativas e gera métricas para o sistema de avaliação continuada do projeto.",
+        "themes": [
+            "engineering",
+            "distributed"
+        ],
+        "stacks": [
+            "html5",
+            "javascript",
+            "python"
+        ]
     },
     {
         "title": "Fran Luz Fotografia",
@@ -101,18 +239,27 @@
                 "class": "bg-ui"
             },
             {
-                "name": "Real Project",
-                "class": "bg-ui"
-            },
-            {
                 "name": "UX/UI",
                 "class": "bg-logic"
+            },
+            {
+                "name": "Prod",
+                "class": "bg-ui"
             }
         ],
         "prodUrl": "https://franluzfotografia.com/",
         "repoUrl": "",
         "challenge": "Criar uma plataforma que transmitisse a essência e o olhar da fotógrafa, garantindo que as imagens carregassem rápido e a navegação fosse intuitiva para potenciais clientes.",
-        "solution": "Desenvolvi uma galeria otimizada com lazy loading e uma arquitetura focada no usuário (User-Centric), reduzindo a taxa de rejeição do portfólio antigo. O layout foi desenhado no Figma antes da implementação final."
+        "solution": "Desenvolvi uma galeria otimizada com lazy loading e uma arquitetura focada no usuário (User-Centric), reduzindo a taxa de rejeição do portfólio antigo. O layout foi desenhado no Figma antes da implementação final.",
+        "themes": [
+            "uiux"
+        ],
+        "stacks": [
+            "html5",
+            "css3",
+            "javascript",
+            "hostinger"
+        ]
     },
     {
         "title": "Fila de Hospital em Tempo Real",
@@ -120,22 +267,36 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Node.js",
+                "name": "Real-Time",
+                "class": "bg-logic"
+            },
+            {
+                "name": "Backend",
                 "class": "bg-back"
             },
             {
-                "name": "Firebase",
-                "class": "bg-back"
-            },
-            {
-                "name": "TypeScript",
+                "name": "Arch",
                 "class": "bg-logic"
             }
         ],
         "prodUrl": "https://hospital-queue-api.vercel.app/",
         "repoUrl": "https://github.com/moimanu/hospital-queue-api",
         "challenge": "Expor a fila de atendimento de um hospital em tempo real para os cidadãos sem expor informações sensíveis ou sobrecarregar a infraestrutura com dados pessoais.",
-        "solution": "Desenvolvimento de uma API para registo de logs e persistência num banco de dados local (SQLite), sincronizando dados simplificados e anónimos com o Firebase Realtime Database para exibição no front-end."
+        "solution": "Desenvolvimento de uma API para registo de logs e persistência num banco de dados local (SQLite), sincronizando dados simplificados e anónimos com o Firebase Realtime Database para exibição no front-end.",
+        "themes": [
+            "distributed",
+            "engineering"
+        ],
+        "stacks": [
+            "typescript",
+            "nodejs",
+            "firebase",
+            "html5",
+            "css3",
+            "sqlite",
+            "vercel",
+            "render"
+        ]
     },
     {
         "title": "SDD Architect",
@@ -143,7 +304,7 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Architecture",
+                "name": "Arch",
                 "class": "bg-logic"
             },
             {
@@ -151,14 +312,20 @@
                 "class": "bg-back"
             },
             {
-                "name": "AI Agents",
+                "name": "AI",
                 "class": "bg-ui"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/sdd-architect-plugin",
         "challenge": "Garantir a organização rigorosa do workspace e gerir o ciclo de vida de especificações técnicas sem degradar a janela de contexto das IAs nem alterar especificações ativas sem propostas validadas.",
-        "solution": "Criação de um assistente automatizado que segrega a infraestrutura de agentes (.agents/) das especificações (openspec/), aplicando governança estrita (SDD-001/002/003) e um fluxo de interação em 3 etapas para geração automatizada de artefatos."
+        "solution": "Criação de um assistente automatizado que segrega a infraestrutura de agentes (.agents/) das especificações (openspec/), aplicando governança estrita (SDD-001/002/003) e um fluxo de interação em 3 etapas para geração automatizada de artefatos.",
+        "themes": [
+            "engineering"
+        ],
+        "stacks": [
+            "markdown"
+        ]
     },
     {
         "title": "Sistemas Distribuidos",
@@ -166,15 +333,7 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Python",
-                "class": "bg-logic"
-            },
-            {
                 "name": "MQTT",
-                "class": "bg-back"
-            },
-            {
-                "name": "gRPC",
                 "class": "bg-back"
             },
             {
@@ -185,7 +344,16 @@
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/sistemas-distribuidos",
         "challenge": "Implementar e comparar diferentes paradigmas de comunicação e arquiteturas distribuídas (event-driven via MQTT, RPC via gRPC, REST e comunicação por sockets TCP com múltiplos formatos de serialização) em um cenário simulado em tempo real.",
-        "solution": "Desenvolvimento de uma suíte prática em Python que engloba um broker/dashboard MQTT com LWT, servidor/cliente gRPC com contratos Proto, API FastAPI RESTful e servidor Socket TCP de serialização multinível (JSON, XML, YAML, CSV, TOML)."
+        "solution": "Desenvolvimento de uma suíte prática em Python que engloba um broker/dashboard MQTT com LWT, servidor/cliente gRPC com contratos Proto, API FastAPI RESTful e servidor Socket TCP de serialização multinível (JSON, XML, YAML, CSV, TOML).",
+        "themes": [
+            "distributed",
+            "engineering"
+        ],
+        "stacks": [
+            "python",
+            "solidity",
+            "grpc"
+        ]
     },
     {
         "title": "Tutu Beans",
@@ -193,22 +361,28 @@
         "category": "logic",
         "tags": [
             {
-                "name": "TypeScript",
-                "class": "bg-logic"
-            },
-            {
-                "name": "Obsidian API",
+                "name": "Obsidian",
                 "class": "bg-ui"
             },
             {
-                "name": "Automation",
+                "name": "Auto",
                 "class": "bg-back"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/tutu-beans",
         "challenge": "Eliminar a fricção no fluxo de escrita técnica, onde o autor precisa mover arquivos manualmente, tratar imagens e atualizar metadados entre um editor local e um CMS remoto.",
-        "solution": "Desenvolvi um plugin em TypeScript que transforma o Obsidian em uma central de publicação. O sistema automatiza a injeção de UUIDs e timestamps no frontmatter, gerencia o ciclo de vida do artigo e resolve o desafio de anexos convertendo imagens locais em Base64 para transmissão via API. O projeto conta com um Dashboard de Sincronização Global para gerenciar o estado dos arquivos em tempo real."
+        "solution": "Desenvolvi um plugin em TypeScript que transforma o Obsidian em uma central de publicação. O sistema automatiza a injeção de UUIDs e timestamps no frontmatter, gerencia o ciclo de vida do artigo e resolve o desafio de anexos convertendo imagens locais em Base64 para transmissão via API. O projeto conta com um Dashboard de Sincronização Global para gerenciar o estado dos arquivos em tempo real.",
+        "themes": [
+            "distributed",
+            "engineering"
+        ],
+        "stacks": [
+            "typescript",
+            "javascript",
+            "css3",
+            "nodejs"
+        ]
     },
     {
         "title": "Conexão Planilha/Site",
@@ -220,10 +394,6 @@
                 "class": "bg-ui"
             },
             {
-                "name": "Real Project",
-                "class": "bg-ui"
-            },
-            {
                 "name": "UX/UI",
                 "class": "bg-logic"
             }
@@ -231,7 +401,17 @@
         "prodUrl": "https://corrida-site.vercel.app/",
         "repoUrl": "https://github.com/moimanu/corrida-site",
         "challenge": "Validar a viabilidade de um portal de eventos de corrida que fosse alimentado de forma descentralizada e sem a necessidade de um banco de dados complexo ou painel administrativo robusto.",
-        "solution": "Desenvolvi um MVP funcional utilizando Vanilla JS para consumir e tratar dados diretamente de uma planilha pública via CSV. A interface foca na clareza da informação e performance, servindo como prova de conceito para uma arquitetura ágil e de baixo custo de manutenção."
+        "solution": "Desenvolvi um MVP funcional utilizando Vanilla JS para consumir e tratar dados diretamente de uma planilha pública via CSV. A interface foca na clareza da informação e performance, servindo como prova de conceito para uma arquitetura ágil e de baixo custo de manutenção.",
+        "themes": [
+            "distributed",
+            "uiux"
+        ],
+        "stacks": [
+            "javascript",
+            "css3",
+            "html5",
+            "vercel"
+        ]
     },
     {
         "title": "Plataforma de aulas",
@@ -239,22 +419,27 @@
         "category": "uiux",
         "tags": [
             {
-                "name": "Responsive",
+                "name": "Resp.",
                 "class": "bg-ui"
             },
             {
-                "name": "JS",
-                "class": "bg-ui"
-            },
-            {
-                "name": "UX Research",
+                "name": "UX",
                 "class": "bg-logic"
             }
         ],
         "prodUrl": "https://myplataformame.vercel.app/",
         "repoUrl": "https://github.com/moimanu/my-plataforma",
         "challenge": "Superar a complexidade visual comum em painéis de ensino, criando uma interface administrativa que priorizasse a clareza cognitiva e a facilidade de gestão para o usuário final.",
-        "solution": "Este projeto marcou meu aprofundamento na manipulação do DOM e na aplicação prática de fundamentos de Design Gráfico ao desenvolvimento Web. Utilizando Vanilla JS, HTML e CSS, foquei em uma hierarquia de informação rigorosa e micro-interações que reforçam a usabilidade, resultando em uma experiência minimalista e intuitiva."
+        "solution": "Este projeto marcou meu aprofundamento na manipulação do DOM e na aplicação prática de fundamentos de Design Gráfico ao desenvolvimento Web. Utilizando Vanilla JS, HTML e CSS, foquei em uma hierarquia de informação rigorosa e micro-interações que reforçam a usabilidade, resultando em uma experiência minimalista e intuitiva.",
+        "themes": [
+            "uiux"
+        ],
+        "stacks": [
+            "html5",
+            "javascript",
+            "css3",
+            "vercel"
+        ]
     },
     {
         "title": "Links Launcher",
@@ -266,18 +451,23 @@
                 "class": "bg-ui"
             },
             {
-                "name": "Minimalism",
-                "class": "bg-ui"
-            },
-            {
-                "name": "UX Research",
+                "name": "UX",
                 "class": "bg-logic"
             }
         ],
         "prodUrl": "https://mylinksme.vercel.app/",
         "repoUrl": "https://github.com/moimanu/my-links",
         "challenge": "Centralizar um workspace digital com links frequentes de forma rápida, eliminando a dependência de favoritos do navegador e garantindo que o acesso fosse instantâneo.",
-        "solution": "Desenvolvi um agregador de links do zero utilizando Vanilla JS, focado na persistência de dados via LocalStorage e manipulação dinâmica de arrays para a gestão da lista. O projeto prioriza a performance e micro-interações, servindo como uma ferramenta de produtividade pessoal que consolida conceitos fundamentais de lógica e armazenamento em client-side."
+        "solution": "Desenvolvi um agregador de links do zero utilizando Vanilla JS, focado na persistência de dados via LocalStorage e manipulação dinâmica de arrays para a gestão da lista. O projeto prioriza a performance e micro-interações, servindo como uma ferramenta de produtividade pessoal que consolida conceitos fundamentais de lógica e armazenamento em client-side.",
+        "themes": [
+            "uiux"
+        ],
+        "stacks": [
+            "css3",
+            "html5",
+            "javascript",
+            "vercel"
+        ]
     },
     {
         "title": "Gamificação",
@@ -285,18 +475,27 @@
         "category": "uiux",
         "tags": [
             {
-                "name": "Interactivity",
+                "name": "UI",
                 "class": "bg-ui"
             },
             {
-                "name": "UX Research",
+                "name": "UX",
                 "class": "bg-logic"
             }
         ],
         "prodUrl": "https://gamificacao-teste.vercel.app/",
         "repoUrl": "https://github.com/moimanu/gamificacao-prototipo",
         "challenge": "Identificar oportunidades de melhoria no engajamento da equipe em uma Empresa Júnior, onde o acompanhamento de metas era feito de forma burocrática e pouco visual via planilhas.",
-        "solution": "Tomei a iniciativa de projetar um wireframe de alta fidelidade que traduzisse a mecânica de pontos em uma experiência gamificada. O foco do projeto foi o Design de Interface (UI) e a Experiência do Usuário (UX), aplicando psicologia das cores e hierarquia visual para criar um leaderboard dinâmico que estimulasse a competitividade saudável e a visibilidade de resultados."
+        "solution": "Tomei a iniciativa de projetar um wireframe de alta fidelidade que traduzisse a mecânica de pontos em uma experiência gamificada. O foco do projeto foi o Design de Interface (UI) e a Experiência do Usuário (UX), aplicando psicologia das cores e hierarquia visual para criar um leaderboard dinâmico que estimulasse a competitividade saudável e a visibilidade de resultados.",
+        "themes": [
+            "uiux"
+        ],
+        "stacks": [
+            "html5",
+            "css3",
+            "javascript",
+            "vercel"
+        ]
     },
     {
         "title": "List Gym",
@@ -304,18 +503,27 @@
         "category": "uiux",
         "tags": [
             {
-                "name": "Product Design",
+                "name": "Product",
                 "class": "bg-ui"
             },
             {
-                "name": "Mobile-First",
+                "name": "Mobile",
                 "class": "bg-ui"
             }
         ],
         "prodUrl": "https://listgym.vercel.app/index.html",
         "repoUrl": "https://github.com/moimanu/list-gym",
         "challenge": "Reduzir a fricção e a distração causada por aplicativos de fitness convencionais, que frequentemente utilizam excesso de cores, gamificação e fluxos complexos que interrompem o foco durante o treino.",
-        "solution": "Desenvolvi meu primeiro projeto com foco em PWA, priorizando uma experiência Mobile-First extremamente limpa. A interface foi desenhada para emular a simplicidade de uma ficha de papel, oferecendo apenas o necessário para o registro de rotinas. O resultado é uma ferramenta utilitária que respeita a atenção do usuário, eliminando ruídos visuais e focando na agilidade do registro físico."
+        "solution": "Desenvolvi meu primeiro projeto com foco em PWA, priorizando uma experiência Mobile-First extremamente limpa. A interface foi desenhada para emular a simplicidade de uma ficha de papel, oferecendo apenas o necessário para o registro de rotinas. O resultado é uma ferramenta utilitária que respeita a atenção do usuário, eliminando ruídos visuais e focando na agilidade do registro físico.",
+        "themes": [
+            "uiux"
+        ],
+        "stacks": [
+            "javascript",
+            "html5",
+            "css3",
+            "vercel"
+        ]
     },
     {
         "title": "Trabalhos de POO",
@@ -323,22 +531,24 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Java",
-                "class": "bg-back"
-            },
-            {
                 "name": "POO",
                 "class": "bg-back"
             },
             {
-                "name": "Architecture",
+                "name": "Arch",
                 "class": "bg-logic"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/trabalhos-de-poo",
         "challenge": "Aplicar de forma prática os pilares da Programação Orientada a Objetos em sistemas que exigissem gestão de dados e relacionamentos complexos entre entidades, indo além da sintaxe básica.",
-        "solution": "Desenvolvi dois sistemas fundamentais em Java: uma gestão de biblioteca (com controle de empréstimos, livros e usuários) e um sistema de membros e gamificação. O projeto foca na estruturação de classes robustas e na persistência de dados via arquivos CSV, servindo como base sólida para o entendimento de abstração, encapsulamento e o fluxo de informações em aplicações backend."
+        "solution": "Desenvolvi dois sistemas fundamentais em Java: uma gestão de biblioteca (com controle de empréstimos, livros e usuários) e um sistema de membros e gamificação. O projeto foca na estruturação de classes robustas e na persistência de dados via arquivos CSV, servindo como base sólida para o entendimento de abstração, encapsulamento e o fluxo de informações em aplicações backend.",
+        "themes": [
+            "engineering"
+        ],
+        "stacks": [
+            "java"
+        ]
     },
     {
         "title": "Exercícios de Lógica",
@@ -346,18 +556,24 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Algorithms",
+                "name": "Algos",
                 "class": "bg-logic"
             },
             {
-                "name": "Problem Solving",
+                "name": "Logic",
                 "class": "bg-logic"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/exercicios-de-logica",
         "challenge": "Desenvolver o raciocínio algorítmico necessário para competições de alto nível, focando em resolução de problemas sob pressão e otimização de recursos.",
-        "solution": "Este repositório é o resultado de um treinamento intensivo de 8 semanas com foco nos desafios da OBI (Olimpíada Brasileira de Informática). Os exercícios abordam desde lógica matemática básica até estruturas de dados mais complexas, focando na eficiência do código para passar em testes de performance e casos de borda técnicos."
+        "solution": "Este repositório é o resultado de um treinamento intensivo de 8 semanas com foco nos desafios da OBI (Olimpíada Brasileira de Informática). Os exercícios abordam desde lógica matemática básica até estruturas de dados mais complexas, focando na eficiência do código para passar em testes de performance e casos de borda técnicos.",
+        "themes": [
+            "algorithms"
+        ],
+        "stacks": [
+            "python"
+        ]
     },
     {
         "title": "CAD Atendimentos",
@@ -371,12 +587,24 @@
             {
                 "name": "Data Flow",
                 "class": "bg-logic"
+            },
+            {
+                "name": "Jakarta Faces",
+                "class": "bg-back"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/cad-atendimentos",
         "challenge": "Compreender a arquitetura de sistemas web corporativos, garantindo que a lógica de negócio, a interface e o acesso aos dados fossem independentes e fáceis de manter.",
-        "solution": "Desenvolvi um sistema de cadastro hospitalar focado na aplicação prática do padrão MVC utilizando Java. A estrutura separa rigorosamente as responsabilidades entre Controllers, Models e Services, proporcionando um fluxo de dados consistente e seguro. O projeto serviu para consolidar conhecimentos em desenvolvimento web backend e organização de projetos em camadas profissionais."
+        "solution": "Desenvolvi um sistema de cadastro hospitalar focado na aplicação prática do padrão MVC utilizando Java. A estrutura separa rigorosamente as responsabilidades entre Controllers, Models e Services, proporcionando um fluxo de dados consistente e seguro. O projeto serviu para consolidar conhecimentos em desenvolvimento web backend e organização de projetos em camadas profissionais.",
+        "themes": [
+            "engineering"
+        ],
+        "stacks": [
+            "java",
+            "html5",
+            "postgresql"
+        ]
     },
     {
         "title": "Fundamentos POO",
@@ -384,18 +612,25 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Concepts",
+                "name": "POO",
                 "class": "bg-back"
             },
             {
-                "name": "Encapsulation",
+                "name": "Encaps.",
                 "class": "bg-back"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/conceitos-fundamentais-poo",
         "challenge": "",
-        "solution": "Projetos iniciais focados no entendimento dos quatro pilares da Programação Orientada a Objetos: Abstração, Encapsulamento, Herança e Polimorfismo."
+        "solution": "Projetos iniciais focados no entendimento dos quatro pilares da Programação Orientada a Objetos: Abstração, Encapsulamento, Herança e Polimorfismo.",
+        "themes": [
+            "engineering",
+            "algorithms"
+        ],
+        "stacks": [
+            "java"
+        ]
     },
     {
         "title": "Intro Prog",
@@ -403,18 +638,24 @@
         "category": "logic",
         "tags": [
             {
-                "name": "Beginner",
+                "name": "Algos",
                 "class": "bg-logic"
             },
             {
-                "name": "Foundations",
+                "name": "Base",
                 "class": "bg-logic"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/moimanu/exercicios-intro-prog",
         "challenge": "",
-        "solution": "Os primeiros passos. Este repositório reflete a evolução lógica da sintaxe básica até estruturas de controle de fluxo e laços de repetição."
+        "solution": "Os primeiros passos. Este repositório reflete a evolução lógica da sintaxe básica até estruturas de controle de fluxo e laços de repetição.",
+        "themes": [
+            "algorithms"
+        ],
+        "stacks": [
+            "java"
+        ]
     },
     {
         "title": "Simulador de Arquivos",
@@ -422,22 +663,26 @@
         "category": "team",
         "tags": [
             {
-                "name": "Java",
-                "class": "bg-logic"
-            },
-            {
-                "name": "Operating Systems",
+                "name": "OS",
                 "class": "bg-back"
             },
             {
-                "name": "Teamwork",
+                "name": "Team",
                 "class": "bg-team"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/allysson-assuncao/simulador-sistema-de-arquivos",
         "challenge": "Simular o funcionamento interno de um Sistema Operacional, focando na gestão de um sistema de arquivos e na execução de comandos via terminal (shell), garantindo a integridade dos dados e a hierarquia de diretórios.",
-        "solution": "Desenvolvido em colaboração acadêmica, este simulador traduz conceitos complexos de SO para uma arquitetura robusta em Java. Utilizamos recursos avançados de POO, como expressões Lambda, para processar comandos de forma funcional e eficiente. O projeto simula operações reais do Linux, gerenciando a alocação de blocos e metadados, sendo um marco na minha compreensão de como software e hardware interagem."
+        "solution": "Desenvolvido em colaboração acadêmica, este simulador traduz conceitos complexos de SO para uma arquitetura robusta em Java. Utilizamos recursos avançados de POO, como expressões Lambda, para processar comandos de forma funcional e eficiente. O projeto simula operações reais do Linux, gerenciando a alocação de blocos e metadados, sendo um marco na minha compreensão de como software e hardware interagem.",
+        "themes": [
+            "engineering",
+            "algorithms"
+        ],
+        "stacks": [
+            "java",
+            "spring"
+        ]
     },
     {
         "title": "Video Processing",
@@ -445,22 +690,25 @@
         "category": "team",
         "tags": [
             {
-                "name": "Processing",
-                "class": "bg-logic"
-            },
-            {
                 "name": "Binary Data",
                 "class": "bg-back"
             },
             {
-                "name": "TeamWork",
+                "name": "Team",
                 "class": "bg-team"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/allysson-assuncao/VideoProcessing",
         "challenge": "Restaurar a qualidade visual de um vídeo antigo afetado por ruídos do tipo 'Salt and Pepper', utilizando técnicas de computação paralela para viabilizar o processamento de grandes matrizes de dados em tempo hábil.",
-        "solution": "Desenvolvido como projeto prático de Organização de Computadores, este trabalho focou na implementação de algoritmos de filtragem de imagem aplicados frame a frame. O diferencial foi a aplicação de conceitos de arquitetura e paralelismo, otimizando o tratamento de pixels para aproveitar o hardware disponível. Foi um marco no entendimento de como a organização do computador dita o limite da performance de software complexos."
+        "solution": "Desenvolvido como projeto prático de Organização de Computadores, este trabalho focou na implementação de algoritmos de filtragem de imagem aplicados frame a frame. O diferencial foi a aplicação de conceitos de arquitetura e paralelismo, otimizando o tratamento de pixels para aproveitar o hardware disponível. Foi um marco no entendimento de como a organização do computador dita o limite da performance de software complexos.",
+        "themes": [
+            "algorithms",
+            "engineering"
+        ],
+        "stacks": [
+            "java"
+        ]
     },
     {
         "title": "ESOF1 Project",
@@ -476,14 +724,25 @@
                 "class": "bg-back"
             },
             {
-                "name": "Teamwork",
+                "name": "Team",
                 "class": "bg-team"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/allysson-assuncao/esof1-project",
         "challenge": "Integrar-se a uma equipe de desenvolvimento de alunos experientes, adaptando-se rapidamente a um fluxo de trabalho profissional sob metodologias ágeis e uma stack tecnológica desconhecida.",
-        "solution": "Este projeto foi minha porta de entrada para a Engenharia de Software aplicada. Atuei em um ambiente de sprints reais, onde aprendi na prática a importância do controle de versão, documentação de requisitos e comunicação em equipe. Mais do que o resultado técnico, o projeto simboliza um salto de maturidade profissional, onde superei a barreira do conhecimento inicial para contribuir com as entregas do time."
+        "solution": "Este projeto foi minha porta de entrada para a Engenharia de Software aplicada. Atuei em um ambiente de sprints reais, onde aprendi na prática a importância do controle de versão, documentação de requisitos e comunicação em equipe. Mais do que o resultado técnico, o projeto simboliza um salto de maturidade profissional, onde superei a barreira do conhecimento inicial para contribuir com as entregas do time.",
+        "themes": [
+            "engineering"
+        ],
+        "stacks": [
+            "typescript",
+            "java",
+            "css3",
+            "javascript",
+            "spring",
+            "postgresql"
+        ]
     },
     {
         "title": "Escalonamento",
@@ -491,17 +750,26 @@
         "category": "team",
         "tags": [
             {
-                "name": "Teamwork",
-                "class": "bg-team"
+                "name": "Optim.",
+                "class": "bg-logic"
             },
             {
-                "name": "Optimization",
-                "class": "bg-logic"
+                "name": "Team",
+                "class": "bg-team"
             }
         ],
         "prodUrl": "",
         "repoUrl": "https://github.com/allysson-assuncao/escalonamento-de-pacientes",
         "challenge": "Simular a gestão de recursos de uma CPU através de diferentes algoritmos de escalonamento, analisando métricas de performance como tempo de espera e turnaround em um contexto hospitalar hipotético.",
-        "solution": "Desenvolvi, em conjunto com a equipe, um simulador que implementa as principais estratégias de escalonamento de Sistemas Operacionais: Round Robin, SJF, SRTF e Prioridade. O projeto utiliza uma arquitetura orientada a interfaces em Java, garantindo a modularidade do código e facilitando a comparação visual entre a eficiência de cada algoritmo no processamento de filas de tarefas."
+        "solution": "Desenvolvi, em conjunto com a equipe, um simulador que implementa as principais estratégias de escalonamento de Sistemas Operacionais: Round Robin, SJF, SRTF e Prioridade. O projeto utiliza uma arquitetura orientada a interfaces em Java, garantindo a modularidade do código e facilitando a comparação visual entre a eficiência de cada algoritmo no processamento de filas de tarefas.",
+        "themes": [
+            "algorithms",
+            "engineering"
+        ],
+        "stacks": [
+            "java",
+            "spring",
+            "postgresql"
+        ]
     }
 ]

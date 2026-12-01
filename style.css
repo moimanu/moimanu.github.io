@@ -111,7 +111,7 @@ header h1 {
 .bento-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    grid-auto-rows: 240px;
+    grid-auto-rows: 265px;
     gap: 1.25rem;
     grid-auto-flow: dense;
 }
@@ -200,16 +200,47 @@ header h1 {
 /* Filters & Buttons */
 .filter-container {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
     gap: 10px;
     margin-bottom: 50px;
 }
 
+.filter-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.stack-filter-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: max-height 0.28s ease, opacity 0.22s ease, margin-top 0.22s ease;
+}
+
+.stack-filter-row.is-open {
+    max-height: 200px;
+    padding-top: 6px;
+    padding-bottom: 4px;
+    opacity: 1;
+    margin-top: 0;
+    overflow: visible;
+    pointer-events: auto;
+}
+
 .filter-btn,
-.btn {
+.btn,
+.stack-btn {
     display: flex;
     align-items: center;
+    gap: 6px;
     padding: 10px 22px;
     border: 1px solid rgba(0, 0, 0, 0.05);
     border-radius: 25px;
@@ -222,6 +253,12 @@ header h1 {
     transition: 0.3s;
 }
 
+.stack-btn {
+    padding: 7px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
 .filter-btn.active,
 .btn,
 .btn-cta {
@@ -230,13 +267,25 @@ header h1 {
     color: white;
 }
 
+.stack-btn.active {
+    border-color: transparent;
+    background: var(--accent);
+    color: white;
+}
+
+.stack-toggle-btn.has-active-stack:not(.active) {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
 .btn-cta {
     background-color: var(--accent);
 }
 
 .filter-btn:hover,
-.btn:hover {
-    transform: translateY(-5px);
+.btn:hover,
+.stack-btn:hover {
+    transform: translateY(-3px);
 }
 
 .minimize-btn {
@@ -283,9 +332,41 @@ header h1 {
     transform: translateY(-8px);
 }
 
+.card-stack-icons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.card-stack-icon {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+    opacity: 0.72;
+    transition: opacity 0.2s ease;
+}
+
+.card:hover .card-stack-icon {
+    opacity: 1;
+}
+
 .card-header {
     margin-top: auto;
+    padding-top: 38px;
     transition: all 0.3s ease;
+}
+
+.card-header h3 {
+    margin-bottom: 6px;
+}
+
+.card-header p {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
 }
 
 .card-details {
@@ -297,7 +378,7 @@ header h1 {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
-    margin-top: 15px;
+    margin-top: 18px;
 }
 
 .card-link-btn {
@@ -342,12 +423,26 @@ header h1 {
     position: relative;
     top: 0;
     left: 0;
-    margin-bottom: 25px;
+    right: auto;
+    flex-wrap: wrap;
+    margin-bottom: 12px;
+}
+
+.card.expanded .card-stack-icons {
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.card.expanded .card-stack-icon {
+    width: 20px;
+    height: 20px;
+    opacity: 0.9;
 }
 
 .card.expanded .card-header {
     margin-top: 0;
-    margin-bottom: 30px;
+    margin-bottom: 14px;
+    padding-top: 0;
 }
 
 .card.expanded .card-header h3 {
@@ -357,6 +452,10 @@ header h1 {
 }
 
 .card.expanded .card-header p {
+    display: block;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+    overflow: visible;
     color: var(--sub);
     font-size: 1.25rem;
 }
@@ -389,7 +488,7 @@ header h1 {
 .tag {
     display: inline-block;
     padding: 4px 10px;
-    border: 1px solid #eee;
+    border: none;
     border-radius: 6px;
     background-color: #f5f5f7;
     color: var(--text);
@@ -407,8 +506,16 @@ header h1 {
 
 .tags-wrapper {
     position: absolute;
-    top: 25px;
-    left: 25px;
+    top: 30px;
+    left: 30px;
+    right: 30px;
+    flex-wrap: nowrap;
+    overflow: hidden;
+}
+
+.tags-wrapper .tag {
+    flex-shrink: 0;
+    white-space: nowrap;
 }
 
 .bg-ui {
@@ -478,8 +585,15 @@ header h1 {
     animation: fadeIn 0.5s ease forwards;
 }
 
-.error-message {
+.error-message,
+.empty-filter-message {
     text-align: center;
+}
+
+.empty-filter-message {
+    padding: 48px 20px;
+    color: var(--sub);
+    font-size: 0.95rem;
 }
 
 .lucide-icon {
@@ -558,8 +672,39 @@ header h1 {
     }
 }
 
-/* Mobile Específico para Expansão */
+/* Mobile Específico para Expansão e Filtros */
 @media (max-width: 768px) {
+    .filter-container {
+        align-items: stretch;
+        margin-bottom: 32px;
+    }
+
+    .filter-row,
+    .stack-filter-row {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        width: 100%;
+        padding: 6px 2px;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .filter-row::-webkit-scrollbar,
+    .stack-filter-row::-webkit-scrollbar {
+        display: none;
+    }
+
+    .stack-filter-row.is-open {
+        max-height: 56px;
+    }
+
+    .filter-row .filter-btn,
+    .stack-filter-row .stack-btn {
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
     .card.expanded {
         height: 100dvh;
         max-height: 100dvh;

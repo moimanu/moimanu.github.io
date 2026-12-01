@@ -15,17 +15,24 @@
         <header class="profile-header">
             <img src="https://avatars.githubusercontent.com/u/113472007?v=4" class="profile-pic" alt="Foto de Perfil">
             <h1>Moisés Emanuel</h1>
-            <p>UI Designer & Graduando em Sistemas de Informação</p>
+            <p>Desenvolvedor de Software & Graduando em Sistemas de Informação</p>
         </header>
 
-        <nav class="filter-container">
-            <button class="filter-btn active" onclick="filterProjects('all', this)">Todos</button>
-            <button class="filter-btn" onclick="filterProjects('uiux', this)">UI/UX</button>
-            <button class="filter-btn" onclick="filterProjects('logic', this)">Lógica</button>
-            <button class="filter-btn" onclick="filterProjects('team', this)">Equipe</button>
+        <nav class="filter-container" aria-label="Filtros de projetos">
+            <div class="filter-row" id="theme-filter-row">
+                <button type="button" class="filter-btn active" onclick="filterByTheme('all', this)">Todos</button>
+                <button type="button" class="filter-btn" onclick="filterByTheme('logic', this)">Engenharia &amp; Lógica</button>
+                <button type="button" class="filter-btn" onclick="filterByTheme('team', this)">Equipe &amp; Sistemas</button>
+                <button type="button" class="filter-btn" onclick="filterByTheme('uiux', this)">UI/UX</button>
+                <button type="button" class="filter-btn stack-toggle-btn" id="stack-toggle-btn" aria-expanded="false" aria-controls="stack-filter-row" onclick="toggleStackFilter()">
+                    <i data-lucide="sliders-horizontal" class="lucide-icon"></i> Stack
+                </button>
+            </div>
+            <div class="stack-filter-row" id="stack-filter-row" aria-hidden="true"></div>
         </nav>
 
         <main class="bento-grid" id="project-grid"></main>
+        <p class="empty-filter-message" id="empty-filter-message" hidden>Nenhum projeto encontrado para essa combinação de filtros.</p>
 
         <footer class="footer">
             <div class="footer-links">
@@ -43,7 +50,6 @@
                 © 2026 • Desenvolvido por Moisés Emanuel
             </p>
         </footer>
-    </div>
     </div>
 
     <script src="script.js"></script>
