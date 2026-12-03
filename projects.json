@@ -1,5 +1,38 @@
 [
     {
+        "title": "Game Tree",
+        "description": "Visualizador interativo de árvore de jogos com depuração passo a passo do algoritmo Minimax.",
+        "category": "logic",
+        "tags": [
+            {
+                "name": "Minimax",
+                "class": "bg-logic"
+            },
+            {
+                "name": "Algos",
+                "class": "bg-back"
+            },
+            {
+                "name": "Viz",
+                "class": "bg-ui"
+            }
+        ],
+        "prodUrl": "https://game-tree-seminar.vercel.app/",
+        "repoUrl": "https://github.com/moimanu/game-tree",
+        "challenge": "Tornar compreensível o funcionamento recursivo do algoritmo Minimax, a avaliação de estados terminais e a exploração da árvore de decisão no Jogo da Velha.",
+        "solution": "Desenvolvi um visualizador interativo em Vanilla JavaScript, HTML5 e CSS3 que constrói a árvore de jogo e permite depurar o algoritmo Minimax passo a passo em tempo real.",
+        "themes": [
+            "algorithms",
+            "uiux"
+        ],
+        "stacks": [
+            "javascript",
+            "html5",
+            "css3",
+            "vercel"
+        ]
+    },
+    {
         "title": "Pet Care",
         "description": "Arquitetura IoT distribuída com consenso bizantino 2f+1, failover automático, Pyro5 RPC, MQTT e dashboard via SSE.",
         "category": "logic",
